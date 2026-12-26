@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @gentveseli1
-- 👀 I’m interested in Web development
+- 👀 I’m interested in Software development
 - 🌱 I’m currently working in Bluebamboo.world
 - 💞️ I’m looking to collaborate on open source projects
 - 📫 How to reach me 'gent.veseli1@gmail.com'
